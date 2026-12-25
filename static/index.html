@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Chat with AmansBot" />
+    <title>AmansBot</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="chat-shell">
+      <header>
+        <p class="eyebrow">AI ASSISTANT</p>
+        <h1>AmansBot</h1>
+        <p class="subtitle">Short, useful answers whenever you need them.</p>
+      </header>
+
+      <section id="messages" class="messages" aria-live="polite">
+        <article class="message assistant">
+          <p>Hello! I’m AmansBot. How can I help?</p>
+        </article>
+      </section>
+
+      <form id="chat-form" class="composer">
+        <label class="sr-only" for="message-input">Your message</label>
+        <textarea id="message-input" rows="1" maxlength="4000" placeholder="Ask anything..." required></textarea>
+        <button id="send-button" type="submit">Send</button>
+      </form>
+      <p id="status" class="status" role="status"></p>
+    </main>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>
